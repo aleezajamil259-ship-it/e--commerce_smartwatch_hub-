@@ -18,7 +18,7 @@
         </div>
         <div class="desc">
             <h3><a href="{{ route('products.show', $product) }}">{{ $product->name }}</a></h3>
-            <span class="price">${{ number_format($product->price, 2) }}</span>
+            <span class="price">£{{ number_format($product->price, 2) }}</span>
         </div>
     </div>
 </div>

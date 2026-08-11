@@ -46,11 +46,11 @@
 
                         <div class="product-detail-price">
                             @if ($product->compare_price && $product->compare_price > $product->price)
-                                <span class="price-compare">${{ number_format($product->compare_price, 2) }}</span>
-                                <span class="price-sale">${{ number_format($product->price, 2) }}</span>
+                                <span class="price-compare">£{{ number_format($product->compare_price, 2) }}</span>
+                                <span class="price-sale">£{{ number_format($product->price, 2) }}</span>
                                 <span class="badge-sale">Sale</span>
                             @else
-                                <span class="price-current">${{ number_format($product->price, 2) }}</span>
+                                <span class="price-current">£{{ number_format($product->price, 2) }}</span>
                             @endif
                         </div>
 
