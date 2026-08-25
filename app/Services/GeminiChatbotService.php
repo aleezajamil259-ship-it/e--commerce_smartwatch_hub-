@@ -441,7 +441,7 @@ class GeminiChatbotService
         foreach ($models as $model) {
             $url = "{$base}/{$model}:generateContent?key={$key}";
 
-            $response = Http::timeout((int) config('services.gemini.timeout', 30))
+            $response = Http::timeout((int) config('services.gemini.timeout', 12))
                 ->acceptJson()
                 ->post($url, $requestBody);
 

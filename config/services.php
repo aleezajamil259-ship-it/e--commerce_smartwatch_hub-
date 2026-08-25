@@ -43,7 +43,7 @@ return [
             'GEMINI_ENDPOINT',
             'https://generativelanguage.googleapis.com/v1beta/models'
         ),
-        'timeout' => (int) env('GEMINI_TIMEOUT', 30),
+        'timeout' => (int) env('GEMINI_TIMEOUT', 12),
     ],
 
 ];
